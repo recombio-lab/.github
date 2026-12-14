@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-![dna]([./images/mountain.jpg](https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExNzA0b2V5bnl1NXZua3pjaGVhdGV4dmh1bXExbG1yNTBmZ2tidWIyNSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/YRzQnWzbn4WIxd3ZYx/giphy.gif))
+![dna](https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExNzA0b2V5bnl1NXZua3pjaGVhdGV4dmh1bXExbG1yNTBmZ2tidWIyNSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/YRzQnWzbn4WIxd3ZYx/giphy.gif)
 <!--
 
 **Here are some ideas to get you started:**
